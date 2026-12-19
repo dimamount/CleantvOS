@@ -5,7 +5,7 @@
   <p><a href="https://github.com/dimamount/CleantvOS/releases"><strong>Релизы</strong></a> · <a href="https://t.me/CleantvOSSupportBot">Помощь в Telegram</a> · <a href="https://t.me/dimamount">Связаться с разработчиком</a></p>
 </div>
 
-<p align="center"><a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><strong>Скачать CleantvOS 1.0 · APK · 34,45 МБ</strong></a></p>
+<p align="center"><a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><strong>Скачать CleantvOS 1.0 · Сборка 3 · APK · 37,67 МБ</strong></a></p>
 
 ## Главный экран
 
