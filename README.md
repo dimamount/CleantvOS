@@ -5,7 +5,7 @@
   <p><a href="https://github.com/dimamount/CleantvOS/releases"><strong>Релизы</strong></a> · <a href="https://t.me/CleantvOSSupportBot">Помощь в Telegram</a> · <a href="https://t.me/dimamount">Связаться с разработчиком</a></p>
 </div>
 
-> **Первый публичный выпуск готовится.** Когда он выйдет, установочный файл APK появится в разделе [Releases](https://github.com/dimamount/CleantvOS/releases).
+<p align="center"><a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><strong>Скачать CleantvOS 1.0 · APK · 34,45 МБ</strong></a></p>
 
 ## Главный экран
 
@@ -23,11 +23,13 @@
 
 ## Установка
 
-Для установки потребуется телевизор или приставка с Android TV 8.0 или новее. Возможность заменить главный экран зависит от прошивки устройства.
+Для установки потребуется телевизор или приставка с Android TV 8.0 или новее и процессором ARM (32 или 64 бита). Возможность заменить главный экран зависит от прошивки устройства.
 
-1. После выхода релиза откройте [Releases](https://github.com/dimamount/CleantvOS/releases) и скачайте файл с расширением **.apk** из раздела **Assets**.
+1. Скачайте [CleantvOS-1.0.apk](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk).
 2. Откройте APK на телевизоре и подтвердите установку.
 3. Запустите CleantvOS и пройдите короткое обучение. Если хотите открывать CleantvOS кнопкой «Домой», выберите его в системном окне выбора главного экрана.
+
+При первом запуске CleantvOS отправляет случайный идентификатор для подсчёта установок. Диагностический отчёт можно отправить отдельно по своему желанию.
 
 ## Как подключить телефон
 
