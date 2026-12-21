@@ -5,9 +5,9 @@
   <p><a href="https://github.com/dimamount/CleantvOS/releases"><strong>Релизы</strong></a> · <a href="https://t.me/CleantvOSSupportBot">Помощь в Telegram</a> · <a href="https://t.me/dimamount">Связаться с разработчиком</a></p>
 </div>
 
-<p align="center"><a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><strong>Скачать CleantvOS 1.0 · Сборка 80 · APK · 35,90 МБ</strong></a></p>
+<p align="center"><a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><strong>Скачать CleantvOS 1.0 · Сборка 86 · APK · 35,90 МБ</strong></a></p>
 
-**Переход со сборки 36 и более ранних версий.** Сборка 80 устанавливается как отдельное приложение. Настройки и разрешения не переносятся. Заново выберите домашний экран, включите службу кнопок для новой версии и подключите телефон к Clean Bridge, если пользуетесь этими функциями.
+**Переход со сборки 36 и более ранних версий.** Сборка 86 устанавливается как отдельное приложение. Настройки и разрешения не переносятся. Заново выберите домашний экран, включите службу кнопок для новой версии и подключите телефон к Clean Bridge, если пользуетесь этими функциями.
 
 ## Главный экран
 
