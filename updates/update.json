@@ -1,7 +1,1 @@
-{
-  "versionCode": 86,
-  "versionName": "1.0",
-  "sha256": "1679ed79bdbf24d567f06e1cbb8035833b818dba3f3f654c299aad4fb0a55bb9",
-  "notes": "Обновление 1.0. Улучшен выбор главного экрана и возврат к предыдущему лаунчеру. Добавлены адресные обновления и профили совместимости. В Clean Bridge и на ТВ теперь одинаковые аватары. Расширена диагностика.",
-  "apkUrl": "https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"
-}
+{}
