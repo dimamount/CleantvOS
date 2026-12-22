@@ -1,1 +1,7 @@
-{}
+{
+  "versionCode": 98,
+  "versionName": "1.0",
+  "sha256": "ded1b2a959ed7d2c1b6fc917fcfab18adcaef56ae5571a9c9defc28cef1d3718",
+  "notes": "Улучшена настройка главного экрана на Android TV и Google TV. В специальных возможностях теперь одна служба «CleantvOS — Управление пультом». Добавлена диагностика воспроизведения, HDR и звука. Установите обновление поверх текущей версии, чтобы сохранить настройки.",
+  "apkUrl": "https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"
+}
