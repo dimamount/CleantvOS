@@ -9,7 +9,7 @@
   <meta property="og:title" content="CleantvOS · Android TV &amp; Google TV">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dimamount.github.io/CleantvOS/">
-  <meta property="og:image" content="https://dimamount.github.io/CleantvOS/media/cover.png">
+  <meta property="og:image" content="https://dimamount.github.io/CleantvOS/media/cover.png?theme=midnight">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:description" content="An animated dock, live wallpapers and the Clean Bridge phone remote. Free for Android TV and Google TV.">
@@ -28,8 +28,8 @@
       document.querySelector('meta[name=description]').content = 'Скачайте CleantvOS для Android TV и Google TV. Настройте док, часы и живые обои. Управляйте телевизором с телефона через Clean Bridge.';
     }
   </script>
-  <link rel="stylesheet" href="style.css">
-  <script src="demo.js" defer></script>
+  <link rel="stylesheet" href="style.css?theme=midnight">
+  <script src="demo.js?theme=midnight" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -58,9 +58,9 @@
     <div class="product" data-scene="dock">
       <div class="tv">
         <div class="screen">
-          <video id="dock" poster="media/home.png" src="media/dock.mp4" preload="metadata" muted loop playsinline aria-label="CleantvOS"></video>
-          <video id="reef" poster="media/reef.jpg" src="media/reef.mp4" preload="none" muted loop playsinline aria-label="Aquarium" hidden></video>
-          <video id="fire" poster="media/fire.jpg" src="media/fire.mp4" preload="none" muted loop playsinline aria-label="Fireplace" hidden></video>
+          <video id="dock" poster="media/home.png?theme=midnight" src="media/dock.mp4?theme=midnight" preload="metadata" muted loop playsinline aria-label="CleantvOS"></video>
+          <video id="reef" poster="media/reef.jpg?theme=midnight" src="media/reef.mp4?theme=midnight" preload="none" muted loop playsinline aria-label="Aquarium" hidden></video>
+          <video id="fire" poster="media/fire.jpg?theme=midnight" src="media/fire.mp4?theme=midnight" preload="none" muted loop playsinline aria-label="Fireplace" hidden></video>
         </div>
       </div>
       <div class="picker">
@@ -71,11 +71,11 @@
         </div>
         <button id="motion" type="button" aria-label="Play"><svg aria-hidden="true" viewBox="0 0 24 24"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M7 5l11 7-11 7Z"/></svg></button>
       </div>
-      <p class="caption" aria-live="polite"><span lang="en">Light and dark icons in the dock</span><span lang="ru">Светлые и тёмные значки в доке</span></p>
+      <p class="caption" aria-live="polite"><span lang="en">Dark icons · Dock magnification</span><span lang="ru">Тёмные значки · Эффект волны</span></p>
     </div>
   </section>
   <section class="wrap feature" id="bridge">
-    <div class="device"><img src="media/bridge.png" width="750" height="1334" alt="Clean Bridge"></div>
+    <div class="device"><img src="media/bridge.png?theme=midnight" width="928" height="1916" alt="Clean Bridge"></div>
     <div class="copy">
       <p class="kicker">Clean Bridge</p>
       <h2><span lang="en">Your phone is<br>the remote.</span><span lang="ru">Пульт уже<br>в телефоне.</span></h2>
@@ -115,8 +115,8 @@
   <section id="community" class="wrap section">
     <h2><span lang="en">Join the community</span><span lang="ru">Сообщество</span></h2>
     <div class="grid">
-      <article><a class="social" href="https://t.me/+Un25QSpwQLA0OTgy"><img src="media/community.png" width="116" height="116" alt="QR Telegram"><div><h3>Telegram ↗</h3><p><span lang="en">See the latest releases, ask a question or share your home screen.</span><span lang="ru">Следите за обновлениями, задавайте вопросы и делитесь своим оформлением.</span></p></div></a></article>
-      <article><a class="social" href="https://github.com/dimamount/CleantvOS"><img src="media/star.png" width="116" height="116" alt="QR GitHub"><div><h3>GitHub ↗</h3><p><span lang="en">Like CleantvOS? Sign in to GitHub and select <strong>Star</strong> to support the project for free.</span><span lang="ru">Нравится CleantvOS? Войдите на GitHub и нажмите <strong>Star</strong>, чтобы бесплатно поддержать проект.</span></p></div></a></article>
+      <article><a class="social" href="https://t.me/+Un25QSpwQLA0OTgy"><img src="media/community.png?theme=midnight" width="116" height="116" alt="QR Telegram"><div><h3>Telegram ↗</h3><p><span lang="en">See the latest releases, ask a question or share your home screen.</span><span lang="ru">Следите за обновлениями, задавайте вопросы и делитесь своим оформлением.</span></p></div></a></article>
+      <article><a class="social" href="https://github.com/dimamount/CleantvOS"><img src="media/star.png?theme=midnight" width="116" height="116" alt="QR GitHub"><div><h3>GitHub ↗</h3><p><span lang="en">Like CleantvOS? Sign in to GitHub and select <strong>Star</strong> to support the project for free.</span><span lang="ru">Нравится CleantvOS? Войдите на GitHub и нажмите <strong>Star</strong>, чтобы бесплатно поддержать проект.</span></p></div></a></article>
     </div>
   </section>
 </main>

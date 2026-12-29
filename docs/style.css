@@ -54,8 +54,8 @@ video{aspect-ratio:16/9;width:100%;border-radius:0.6% / 1%;scroll-margin-top:20v
 #motion.playing .play{display:none}
 .caption{text-align:center;margin:12px 0 0;font-size:14px}
 .feature{position:relative;background:radial-gradient(ellipse 49% 120% at 16% 88%,#303371 0%,transparent 85%),linear-gradient(125deg,#1c223d,#101320 70%);display:grid;grid-template-columns:44% 56%;align-items:center;overflow:hidden;border-radius:36px;border:1px solid var(--line);padding:58px 6% 58px 0}
-.device{width:clamp(209px,21vw,264px);justify-self:center;border-radius:14%/8%;padding:7px;background:#090a10;border:2px solid #7d8099;box-shadow:0 25px 48px #030316aa,inset 0 1px 1px #fffa}
-.device img{border-radius:12%/7%}
+.device{width:clamp(235px,22vw,286px);justify-self:center;filter:drop-shadow(0 24px 24px #03031699)}
+.device img{width:100%;height:auto}
 h2{font-size:clamp(38px,4.2vw,60px);margin-bottom:22px}
 ol{list-style:none;padding:0;margin:26px 0;counter-reset:step}
 li{display:flex;gap:13px;align-items:flex-start;margin:14px 0;counter-increment:step}
@@ -106,7 +106,7 @@ footer .brand{margin-right:auto;font-size:19px}
   .kicker{margin-bottom:12px}
   .pitch .actions{justify-content:center;gap:22px}
   .feature{padding:40px 8%;grid-template-columns:1fr;gap:30px;border-radius:26px}
-  .device{order:2;width:198px}
+  .device{order:2;width:clamp(206px,65vw,264px)}
   .grid{grid-template-columns:1fr;gap:14px}
   .social img{width:104px}
   footer .brand{flex-basis:100%}

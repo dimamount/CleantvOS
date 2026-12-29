@@ -6,7 +6,7 @@ const play = document.querySelector('#motion');
 const lang = document.querySelector('.lang');
 const caption = document.querySelector('.caption');
 const labels = {
-  dock: ru ? 'Светлые и тёмные значки в доке' : 'Light and dark icons in the dock',
+  dock: ru ? 'Тёмные значки · Эффект волны' : 'Dark icons · Dock magnification',
   reef: ru ? 'Живые обои · Аквариум' : 'Live wallpaper · Aquarium',
   fire: ru ? 'Живые обои · Камин' : 'Live wallpaper · Fireplace'
 };

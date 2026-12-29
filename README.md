@@ -15,7 +15,7 @@
 
 Move through the dock with your remote. The selected icon grows as the others slide aside. Adjust the size and magnification, switch between light and dark icons or hide the divider.
 
-<a href="https://dimamount.github.io/CleantvOS/?lang=en#dock"><img src="docs/media/dock.gif" alt="Navigating the dock and switching between light and dark icons" width="100%"></a>
+<a href="https://dimamount.github.io/CleantvOS/?lang=en#dock"><img src="docs/media/dock.gif" alt="Navigating six apps and shortcuts in the dark dock" width="100%"></a>
 
 **New in 1.0.** Hold **OK** on **Files** and select **Remove from Dock** to move it to **All applications**. Add it back to restore it on the far right. When you hide the divider, the dock automatically evens out the spacing.
 
@@ -37,7 +37,7 @@ Choose a coral reef or the new fireplace in **Wallpaper → Live wallpapers**. S
 
 ## Clean Bridge
 
-<img align="right" src="docs/media/bridge.png" width="128" alt="Clean Bridge">
+<img align="right" src="docs/media/bridge.png" width="168" alt="Clean Bridge">
 
 Use your phone as a remote, launch apps and send photos to your TV.
 
