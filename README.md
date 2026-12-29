@@ -5,9 +5,9 @@
 <p align="center"><strong>An Apple-inspired launcher for Android TV and Google TV.</strong><br>Pin your favorite apps, bring the screen to life with video wallpapers and use your phone as a remote.</p>
 <p align="center"><img src="docs/media/info-en.svg" width="408" alt="CleantvOS 1.0 · Android TV 8.0+ · Free, no subscriptions"></p>
 <p align="center">
-<a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><img src="docs/media/download-en.svg" alt="Download APK" width="196"></a>
-<a href="#installation"><img src="docs/media/install-en.svg" alt="Install on TV" width="185"></a>
-<a href="https://t.me/+Un25QSpwQLA0OTgy"><img src="docs/media/tg-en.svg" alt="Telegram" width="152"></a>
+<a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><img src="docs/media/download-en.svg" alt="Download APK" width="184"></a>
+<a href="#installation"><img src="docs/media/install-en.svg" alt="Install on TV" width="174"></a>
+<a href="https://t.me/+Un25QSpwQLA0OTgy"><img src="docs/media/tg-en.svg" alt="Telegram" width="143"></a>
 </p>
 <p align="center">Downloader　<code>7175560</code>　 ·　 <a href="https://github.com/dimamount/CleantvOS/releases/latest">Release notes</a>　 ·　 <a href="https://t.me/CleantvOSSupportBot">Get help</a></p>
 

@@ -5,9 +5,9 @@
 <p align="center"><strong>Лаунчер для Android TV и Google TV в стиле Apple.</strong><br>Соберите свой док, включите живые обои и управляйте телевизором с телефона.</p>
 <p align="center"><img src="docs/media/info-ru.svg" width="408" alt="CleantvOS 1.0 · Android TV 8.0+ · Бесплатно, без подписок"></p>
 <p align="center">
-<a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><img src="docs/media/download-ru.svg" alt="Скачать APK" width="196"></a>
-<a href="#установка"><img src="docs/media/install-ru.svg" alt="Установка" width="185"></a>
-<a href="https://t.me/+Un25QSpwQLA0OTgy"><img src="docs/media/tg-ru.svg" alt="Telegram" width="152"></a>
+<a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><img src="docs/media/download-ru.svg" alt="Скачать APK" width="184"></a>
+<a href="#установка"><img src="docs/media/install-ru.svg" alt="Установка" width="174"></a>
+<a href="https://t.me/+Un25QSpwQLA0OTgy"><img src="docs/media/tg-ru.svg" alt="Telegram" width="143"></a>
 </p>
 <p align="center">Downloader　<code>7175560</code>　 ·　 <a href="https://github.com/dimamount/CleantvOS/releases/latest">Что нового</a>　 ·　 <a href="https://t.me/CleantvOSSupportBot">Помощь</a></p>
 
