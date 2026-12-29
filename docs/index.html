@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080a14">
+  <title>CleantvOS — Free launcher for Android TV &amp; Google TV</title>
+  <meta name="description" content="Make Android TV and Google TV your own with an animated dock, live wallpapers, custom clocks and Clean Bridge phone controls. Download the free CleantvOS APK.">
+  <meta property="og:title" content="CleantvOS · Android TV &amp; Google TV">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dimamount.github.io/CleantvOS/">
+  <meta property="og:image" content="https://dimamount.github.io/CleantvOS/media/cover.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:description" content="An animated dock, live wallpapers and the Clean Bridge phone remote. Free for Android TV and Google TV.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://dimamount.github.io/CleantvOS/">
+  <link rel="alternate" hreflang="ru" href="https://dimamount.github.io/CleantvOS/?lang=ru">
+  <link rel="alternate" hreflang="en" href="https://dimamount.github.io/CleantvOS/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://dimamount.github.io/CleantvOS/">
+  <link rel="icon" href="media/mark.svg">
+  <script>
+    const pref = new URLSearchParams(location.search).get('lang');
+    const ru = ['en','ru'].includes(pref) ? pref === 'ru' : /^ru(-|$)/i.test(navigator.language);
+    if (ru) {
+      document.documentElement.lang = 'ru';
+      document.title = 'CleantvOS — бесплатный лаунчер для Android TV и Google TV';
+      document.querySelector('meta[name=description]').content = 'Скачайте CleantvOS для Android TV и Google TV. Настройте док, часы и живые обои. Управляйте телевизором с телефона через Clean Bridge.';
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="get" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.5 3 6.2 7 1-5 4.8 1.2 6.9L12 18l-6.2 3.4L7 14.5 2 9.7l7-1Z"/></symbol>
+
+</svg>
+<header class="wrap">
+  <a class="brand" href="#top"><img src="media/mark.svg" alt="" width="34" height="34">CleantvOS</a>
+  <nav>
+    <a href="#bridge">Clean Bridge</a>
+    <a href="#install"><span lang="en">Install</span><span lang="ru">Установка</span></a>
+    <a href="#community"><span lang="en">Community</span><span lang="ru">Сообщество</span></a>
+  </nav>
+  <div class="end"><a class="git" href="https://github.com/dimamount/CleantvOS"><svg aria-hidden="true"><use href="#star"/></svg> GitHub</a><a class="lang" hreflang="ru" href="?lang=ru"><span lang="en">RU</span><span lang="ru">EN</span></a></div>
+</header>
+<main id="top">
+  <section class="hero wrap">
+    <div class="pitch">
+      <p class="kicker">Android TV <em>·</em> Google TV</p>
+      <h1><span lang="en">Your TV,<br><b>your way.</b></span><span lang="ru">Главный экран<br><b>на ваш вкус.</b></span></h1>
+      <p><span lang="en">CleantvOS puts your favorite apps in an animated dock. Pick a live wallpaper, style the clock and use your phone as a remote.</span><span lang="ru">Соберите любимые приложения в доке CleantvOS. Настройте часы, включите живые обои и управляйте телевизором с телефона.</span></p>
+      <div class="actions"><a class="primary" href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><svg aria-hidden="true"><use href="#get"/></svg><span lang="en">Download APK</span><span lang="ru">Скачать APK</span></a><a class="text" href="#install"><span lang="en">Install on TV</span><span lang="ru">Как установить</span> ↓</a></div>
+      <small><span lang="en">Free</span><span lang="ru">Бесплатно</span> · CleantvOS 1.0 · Android 8.0+</small>
+    </div>
+    <div class="product" data-scene="dock">
+      <div class="tv">
+        <div class="screen">
+          <video id="dock" poster="media/home.png" src="media/dock.mp4" preload="metadata" muted loop playsinline aria-label="CleantvOS"></video>
+          <video id="reef" poster="media/reef.jpg" src="media/reef.mp4" preload="none" muted loop playsinline aria-label="Aquarium" hidden></video>
+          <video id="fire" poster="media/fire.jpg" src="media/fire.mp4" preload="none" muted loop playsinline aria-label="Fireplace" hidden></video>
+        </div>
+      </div>
+      <div class="picker">
+        <div class="switches">
+          <button type="button" aria-controls="dock" aria-pressed="true"><span lang="en">Dock</span><span lang="ru">Док</span></button>
+          <button type="button" aria-controls="reef" aria-pressed="false"><span lang="en">Aquarium</span><span lang="ru">Аквариум</span></button>
+          <button type="button" aria-controls="fire" aria-pressed="false"><span lang="en">Fireplace</span><span lang="ru">Камин</span></button>
+        </div>
+        <button id="motion" type="button" aria-label="Play"><svg aria-hidden="true" viewBox="0 0 24 24"><path class="pause" d="M8 5v14M16 5v14"/><path class="play" d="M7 5l11 7-11 7Z"/></svg></button>
+      </div>
+      <p class="caption" aria-live="polite"><span lang="en">Light and dark icons in the dock</span><span lang="ru">Светлые и тёмные значки в доке</span></p>
+    </div>
+  </section>
+  <section class="wrap feature" id="bridge">
+    <div class="device"><img src="media/bridge.png" width="750" height="1334" alt="Clean Bridge"></div>
+    <div class="copy">
+      <p class="kicker">Clean Bridge</p>
+      <h2><span lang="en">Your phone is<br>the remote.</span><span lang="ru">Пульт уже<br>в телефоне.</span></h2>
+      <p><span lang="en">Launch apps, type on your phone or send a photo to the big screen.</span><span lang="ru">Запускайте приложения, набирайте текст и отправляйте фотографии на большой экран.</span></p>
+      <ol>
+        <li><span lang="en">Connect the phone and TV to the same home network.</span><span lang="ru">Подключите телефон и ТВ к одной домашней сети.</span></li>
+        <li><span lang="en">Turn on Clean Bridge in CleantvOS settings on your TV. Scan the pairing QR code with your phone.</span><span lang="ru">В настройках CleantvOS на телевизоре включите Clean Bridge. Отсканируйте телефоном QR-код сопряжения.</span></li>
+        <li><span lang="en">Follow the prompts, match the codes and confirm on your TV.</span><span lang="ru">Следуйте подсказкам, сверьте коды и подтвердите подключение на телевизоре.</span></li>
+      </ol>
+      <a class="text" href="https://t.me/CleantvOSSupportBot"><span lang="en">Pairing help</span><span lang="ru">Помощь с подключением</span> ↗</a>
+    </div>
+  </section>
+  <section id="install" class="wrap section">
+    <h2><span lang="en">Install CleantvOS</span><span lang="ru">Установка CleantvOS</span></h2>
+    <p><span lang="en">For Android TV and Google TV devices running Android 8.0 or later with a 32-bit or 64-bit ARM processor. No subscription required.</span><span lang="ru">Для телевизоров и приставок на Android TV и Google TV с Android 8.0 и новее и процессором ARM 32 или 64 бита. Без подписки.</span></p>
+    <div class="grid">
+      <article>
+        <h3><span lang="en">On your TV</span><span lang="ru">Через Downloader</span></h3>
+        <p><span lang="en">Install Downloader from Google Play on your TV. Enter the code below, select <strong>Go</strong> and confirm installation when the download finishes.</span><span lang="ru">Установите Downloader из Google Play на телевизоре. Введите код ниже, нажмите <strong>Go</strong> и подтвердите установку после загрузки.</span></p>
+        <div class="number"><strong>7175560</strong><button id="copy" type="button" aria-live="polite"><span lang="en">Copy</span><span lang="ru">Скопировать</span></button></div>
+      </article>
+      <article>
+        <h3><span lang="en">With a USB drive</span><span lang="ru">С флешки</span></h3>
+        <p><span lang="en">Download the official APK to a USB drive. Connect it to your TV, open the APK in a file manager and confirm installation.</span><span lang="ru">Скачайте официальный APK на флешку. Подключите её к телевизору, откройте APK в файловом менеджере и подтвердите установку.</span></p>
+        <div class="actions"><a class="text" href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk">CleantvOS-1.0.apk ↓</a><a class="text" href="https://disk.yandex.ru/d/eh0edJmlAnRj6Q"><span lang="en">Yandex Disk</span><span lang="ru">Яндекс Диск</span> ↗</a></div>
+      </article>
+    </div>
+    <details><summary><span lang="en">First launch and the Home button</span><span lang="ru">Первый запуск и кнопка «Домой»</span></summary>
+      <p><span lang="en">Complete the tutorial and select <strong>Get started</strong>. Try CleantvOS before making it your home screen. The optional <strong>General → Set as default launcher</strong> switch disables the stock launcher on supported devices. Availability depends on your TV firmware.</span><span lang="ru">Пройдите обучение и нажмите <strong>«Начать»</strong>. Проверьте работу CleantvOS перед сменой главного экрана. Переключатель <strong>«Основные» → «Сделать лаунчером по умолчанию»</strong> отключает штатный лаунчер на поддерживаемых устройствах. Возможность смены зависит от прошивки.</span></p>
+    </details>
+    <details><summary><span lang="en">Updates, verification and privacy</span><span lang="ru">Обновления, проверка файла и данные</span></summary>
+      <p><span lang="en">Go to <strong>General → Software update → Check for updates</strong> in CleantvOS settings. If Android installs an update as a separate app, keep the previous launcher until you have verified the new one. Settings and permissions do not transfer between separate apps.</span><span lang="ru">В настройках CleantvOS выберите <strong>«Основные» → «Обновление ПО» → «Проверить обновления»</strong>. Если Android устанавливает CleantvOS как отдельное приложение, сохраните прежний лаунчер до проверки нового. Настройки и разрешения между разными приложениями не переносятся автоматически.</span></p>
+      <p><span lang="en">At first launch CleantvOS sends a random identifier to count installations. Diagnostic reports are optional.</span><span lang="ru">При первом запуске CleantvOS отправляет случайный идентификатор для подсчёта установок. Отправка диагностических отчётов добровольная.</span></p>
+      <a class="text" href="https://github.com/dimamount/CleantvOS/releases/latest"><span lang="en">Release notes</span><span lang="ru">Что нового</span> ↗</a>　<a class="text" href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk.sha256">SHA-256 ↓</a>
+    </details>
+  </section>
+  <section id="community" class="wrap section">
+    <h2><span lang="en">Join the community</span><span lang="ru">Сообщество</span></h2>
+    <div class="grid">
+      <article><a class="social" href="https://t.me/+Un25QSpwQLA0OTgy"><img src="media/community.png" width="116" height="116" alt="QR Telegram"><div><h3>Telegram ↗</h3><p><span lang="en">See the latest releases, ask a question or share your home screen.</span><span lang="ru">Следите за обновлениями, задавайте вопросы и делитесь своим оформлением.</span></p></div></a></article>
+      <article><a class="social" href="https://github.com/dimamount/CleantvOS"><img src="media/star.png" width="116" height="116" alt="QR GitHub"><div><h3>GitHub ↗</h3><p><span lang="en">Like CleantvOS? Sign in to GitHub and select <strong>Star</strong> to support the project for free.</span><span lang="ru">Нравится CleantvOS? Войдите на GitHub и нажмите <strong>Star</strong>, чтобы бесплатно поддержать проект.</span></p></div></a></article>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#top"><img src="media/mark.svg" width="28" height="28" alt="">CleantvOS</a>
+  <a href="https://github.com/dimamount/CleantvOS/releases"><span lang="en">Releases</span><span lang="ru">Релизы</span></a>
+  <a href="https://t.me/CleantvOSSupportBot"><span lang="en">Support bot</span><span lang="ru">Бот поддержки</span></a>
+  <a href="https://t.me/dimamount"><span lang="en">Contact the developer</span><span lang="ru">Написать разработчику</span></a>
+</footer>
+</body>
+</html>

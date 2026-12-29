@@ -1,56 +1,81 @@
-<div align="center">
-  <img src="assets/cleantvos.jpg" alt="CleantvOS" width="640">
-  <h1>CleantvOS для Android TV</h1>
-  <p>Любимые приложения в доке, видеозаставки на экране блокировки и пульт в телефоне.</p>
-  <p><a href="https://github.com/dimamount/CleantvOS/releases"><strong>Релизы</strong></a> · <a href="https://t.me/CleantvOSSupportBot">Помощь в Telegram</a> · <a href="https://t.me/dimamount">Связаться с разработчиком</a></p>
-</div>
+<p align="center"><b>English</b>　·　<a href="README.ru.md" lang="ru">Русский</a>　 ·　 <a href="https://dimamount.github.io/CleantvOS/?lang=en">Interactive demo ↗</a></p>
 
-<p align="center"><a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><strong>Скачать CleantvOS 1.0 · APK</strong></a></p>
+<a href="https://dimamount.github.io/CleantvOS/?lang=en"><img src="docs/media/cover.png" width="100%" alt="CleantvOS — Android TV &amp; Google TV"></a>
 
-**Переход с ранних версий.** Если Android устанавливает CleantvOS как отдельное приложение, сохраните прежний лаунчер до проверки нового. Настройки и разрешения не переносятся. Заново выберите домашний экран, включите службу кнопок для новой версии и подключите телефон к Clean Bridge, если пользуетесь этими функциями.
+<p align="center"><strong>An Apple-inspired launcher for Android TV and Google TV.</strong><br>Pin your favorite apps, bring the screen to life with video wallpapers and use your phone as a remote.</p>
+<p align="center"><img src="docs/media/info-en.svg" width="408" alt="CleantvOS 1.0 · Android TV 8.0+ · Free, no subscriptions"></p>
+<p align="center">
+<a href="https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk"><img src="docs/media/download-en.svg" alt="Download APK" width="196"></a>
+<a href="#installation"><img src="docs/media/install-en.svg" alt="Install on TV" width="185"></a>
+<a href="https://t.me/+Un25QSpwQLA0OTgy"><img src="docs/media/tg-en.svg" alt="Telegram" width="152"></a>
+</p>
+<p align="center">Downloader　<code>7175560</code>　 ·　 <a href="https://github.com/dimamount/CleantvOS/releases/latest">Release notes</a>　 ·　 <a href="https://t.me/CleantvOSSupportBot">Get help</a></p>
 
-## Что нового
+## Your apps, one click away
 
-- В настройках дока теперь можно скрыть разделитель. Расстояние между значками выравнивается автоматически.
-- Папку «Файлы» можно убрать в «Все приложения». Удерживайте ОК на папке и выберите «Убрать из дока». При возврате она займёт крайнее правое место.
-- В разделе «Обои» → «Живые обои» появился камин. Выберите его и скачайте видео на телевизор.
+Move through the dock with your remote. The selected icon grows as the others slide aside. Adjust the size and magnification, switch between light and dark icons or hide the divider.
 
-## Главный экран
+<a href="https://dimamount.github.io/CleantvOS/?lang=en#dock"><img src="docs/media/dock.gif" alt="Navigating the dock and switching between light and dark icons" width="100%"></a>
 
-- **Док.** Закрепите приложения, которыми пользуетесь каждый день, и расположите их в удобном порядке.
-- **Часы и погода.** Выберите шрифт, размер и стиль часов. Добавьте свой город, чтобы видеть погоду рядом со временем.
-- **Обои и Ambient Mode.** Выберите фотографию или видеозаставку. С динамическими обоями при разблокировке видео плавно останавливается, а последний кадр остаётся на рабочем столе.
-- **Clean Bridge.** Управляйте телевизором со смартфона, запускайте приложения и передавайте фотографии.
+**New in 1.0.** Hold **OK** on **Files** and select **Remove from Dock** to move it to **All applications**. Add it back to restore it on the far right. When you hide the divider, the dock automatically evens out the spacing.
+
+## Live wallpapers
+
+Choose a coral reef or the new fireplace in **Wallpaper → Live wallpapers**. Select a scene to download it to your TV. Click a preview below to see it in motion.
+
+<p align="center"><a href="https://dimamount.github.io/CleantvOS/?lang=en#reef"><img src="docs/media/reef.jpg" width="49%" alt="Watch the aquarium"></a> <a href="https://dimamount.github.io/CleantvOS/?lang=en#fire"><img src="docs/media/fire.jpg" width="49%" alt="Watch the fireplace"></a></p>
+
+- **Clock and weather.** Change the font, size, color and glass effect. Add a city to show the weather next to the clock.
+- **Ambient Mode.** Choose a video screensaver. With dynamic wallpaper enabled, the video slows to a stop when you unlock the TV and the last frame stays on your home screen.
 
 <details>
-<summary>Посмотреть выбор обоев в интерактивном обучении</summary>
+<summary>See the wallpaper carousel in the tutorial</summary>
 
-![Карусель коллекций обоев в обучении CleantvOS](assets/wallpapers.png)
+![Wallpaper collections](assets/wallpapers.png)
 
 </details>
 
-## Установка
+## Clean Bridge
 
-**Через Downloader на телевизоре**
+<img align="right" src="docs/media/bridge.png" width="128" alt="Clean Bridge">
 
-Установите Downloader из Google Play, введите код **7175560** и нажмите **Go**. Дождитесь загрузки и подтвердите установку CleantvOS.
+Use your phone as a remote, launch apps and send photos to your TV.
 
-**Через файл APK**
+1. Connect both devices to the same home network.
+2. Open **CleantvOS settings → Clean Bridge** on the TV and enable it.
+3. Scan the pairing QR code on your TV with your phone and follow the instructions. Match the codes and approve the connection on the TV.
 
-Для установки потребуется телевизор или приставка с Android TV 8.0 или новее и процессором ARM (32 или 64 бита). Возможность заменить главный экран зависит от прошивки устройства.
+[Pairing help](https://t.me/CleantvOSSupportBot)
 
-1. Скачайте [CleantvOS-1.0.apk](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk).
-2. Откройте APK на телевизоре и подтвердите установку.
-3. Запустите CleantvOS и после обучения настройте профиль или отложите этот шаг. На экране «Всё готово» нажмите «Начать». Чтобы назначить CleantvOS главным экраном, откройте «Настройки CleantvOS» → «Основные» → «Сделать лаунчером по умолчанию». На поддерживаемых устройствах этот переключатель отключает штатный лаунчер.
+<br clear="all">
 
-При первом запуске CleantvOS отправляет случайный идентификатор для подсчёта установок. Диагностический отчёт можно отправить отдельно по своему желанию.
+## Installation
 
-## Как подключить телефон
+**Requirements.** Android TV or Google TV device running Android 8.0 or later, with a 32-bit or 64-bit ARM processor. No root access required for installation.
 
-Подключите телефон и телевизор к одной домашней сети. На телевизоре откройте **Настройки CleantvOS → Clean Bridge**, отсканируйте QR-код камерой телефона и подтвердите подключение на телевизоре.
+**On your TV.** Install Downloader from Google Play, enter **7175560** and press **Go**. Wait for the download and confirm installation.
 
-## Обновления и помощь
+**Using a USB drive.** Download [CleantvOS-1.0.apk](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk) or use the [Yandex Disk mirror](https://disk.yandex.ru/d/eh0edJmlAnRj6Q). Copy the APK to the drive, open it on the TV and confirm installation. [SHA-256](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk.sha256)
 
-Проверить версию можно в **Настройки CleantvOS → Основные → Обновление ПО → Проверить обновления**.
+**First launch.** Complete the tutorial, set up your profile or skip it for now, then select **Get started**. Check that the launcher works before changing your default home screen.
 
-Если что-то не работает, откройте [помощник CleantvOS](https://t.me/CleantvOSSupportBot). В сообщении разработчику укажите модель телевизора, версию Android, версию CleantvOS и действия, после которых возникла ошибка. Пароли и коды подключения оставьте при себе.
+> **Optional.** In **CleantvOS settings → General → Set as default launcher**, switching this on disables the stock launcher on supported devices. Availability depends on your TV firmware.
+
+<details>
+<summary>Upgrading from an early version</summary>
+
+If Android installs CleantvOS as a separate app, keep the old launcher until you have tested the new one. Settings and permissions do not transfer automatically between separate apps. Choose your home screen again, enable the remote button service and reconnect your phone if you use those features. An official APK cannot update a copy signed with a different key.
+
+</details>
+
+## Updates and support
+
+Check for updates on your TV under **CleantvOS settings → General → Software update → Check for updates**.
+
+At first launch, CleantvOS sends a random identifier to count installations. Sending a diagnostic report is optional. For support, include your TV model, Android and CleantvOS versions, and steps to reproduce the issue. Never share passwords or pairing codes.
+
+[All releases](https://github.com/dimamount/CleantvOS/releases) · [Telegram community](https://t.me/+Un25QSpwQLA0OTgy) · [Support bot](https://t.me/CleantvOSSupportBot) · [Contact the developer](https://t.me/dimamount)
+
+---
+
+<p align="center"><strong>Like CleantvOS?</strong> Select <b>Star</b> at the top of this <a href="https://github.com/dimamount/CleantvOS">GitHub page</a> to support the project. ★</p>
