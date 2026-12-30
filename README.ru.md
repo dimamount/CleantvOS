@@ -55,7 +55,7 @@
 
 **На телевизоре.** Установите Downloader из Google Play, введите код **7175560** и нажмите **Go**. Дождитесь загрузки и подтвердите установку.
 
-**С флешки.** Скачайте [CleantvOS-1.0.apk](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk) или воспользуйтесь [зеркалом на Яндекс Диске](https://disk.yandex.ru/d/9EcKvRo3mM-7Lw). Скопируйте APK на флешку, откройте файл на телевизоре и подтвердите установку. [SHA-256](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk.sha256)
+**С флешки.** Скачайте [CleantvOS-1.0.apk](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk) или воспользуйтесь [зеркалом на Яндекс Диске](https://disk.yandex.ru/d/eh0edJmlAnRj6Q). Скопируйте APK на флешку, откройте файл на телевизоре и подтвердите установку. [SHA-256](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk.sha256)
 
 **Первый запуск.** Пройдите обучение, настройте профиль или отложите этот шаг. На экране «Всё готово» нажмите **«Начать»**. Проверьте работу лаунчера перед сменой главного экрана.
 
