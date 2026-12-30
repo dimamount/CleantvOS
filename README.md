@@ -55,7 +55,7 @@ Use your phone as a remote, launch apps and send photos to your TV.
 
 **On your TV.** Install Downloader from Google Play, enter **7175560** and press **Go**. Wait for the download and confirm installation.
 
-**Using a USB drive.** Download [CleantvOS-1.0.apk](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk) or use the [Yandex Disk mirror](https://disk.yandex.ru/d/eh0edJmlAnRj6Q). Copy the APK to the drive, open it on the TV and confirm installation. [SHA-256](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk.sha256)
+**Using a USB drive.** Download [CleantvOS-1.0.apk](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk) or use the [Yandex Disk mirror](https://disk.yandex.ru/d/9EcKvRo3mM-7Lw). Copy the APK to the drive, open it on the TV and confirm installation. [SHA-256](https://github.com/dimamount/CleantvOS/releases/download/v1.0/CleantvOS-1.0.apk.sha256)
 
 **First launch.** Complete the tutorial, set up your profile or skip it for now, then select **Get started**. Check that the launcher works before changing your default home screen.
 
